@@ -1,0 +1,3 @@
+There are a few different troops that you as the player have at your disposal. There is the basic gunman who has only medium range and is fairly cheap. There is also the cannon or artillery with slow speed, but can deal huge amounts of area damage. It is the most expensive, but can be worth it against the General and his Elites.
+
+~ More to be added eventually...
